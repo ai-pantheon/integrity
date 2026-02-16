@@ -2,13 +2,23 @@
 
 **If a single bit changes, you know.**
 
-Tamper detection, hash-chain verification, and signature validation for the Pantheon platform. Integrity ensures that your data, your documents, and your AI's memory haven't been modified by anyone — including us.
+## In Plain English
+
+You know how when you seal an envelope, you can tell if someone opened it? The seal is broken. You know it was tampered with.
+
+**Integrity does that for your digital stuff.**
+
+Every piece of data you store gets a unique fingerprint — like a wax seal. That fingerprint depends on every single letter, every number, every space. Change one character and the fingerprint breaks. We chain those fingerprints together so you can check everything at once: did anything change? Who changed it? When?
+
+This matters because most companies say "we won't change your data." That's a promise. Promises get broken. Integrity replaces the promise with proof. You don't have to trust us. You can check for yourself.
+
+**What does "open source" mean?** It means this code is public. You can read every line. You can run it yourself. You can have an expert you trust review it. We're not asking you to take our word for it — we're showing you the receipts.
 
 Read the manifesto: **[ai-pantheon.ai](https://ai-pantheon.ai)**
 
 ---
 
-## What Is This?
+## What Is This? (The Technical Version)
 
 Every system that stores data makes an implicit promise: we won't change your stuff. Most systems enforce that promise with access controls — rules that can be rewritten by anyone with admin access.
 
